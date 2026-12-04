@@ -95,3 +95,11 @@ export interface LiveGroupUpdate {
   judge_slot?: number | null;
   status?: JudgeStatus;
 }
+
+export interface ReleaseStatus {
+  release_key: string;
+  is_released: boolean;
+  released_at: string | null;
+  total_candidates: number;
+  unscored_count: number;
+}

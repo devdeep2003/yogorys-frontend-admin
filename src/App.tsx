@@ -6,6 +6,7 @@ import { TopBar } from "./components/TopBar";
 import { CandidatesPage } from "./pages/CandidatesPage";
 import { ExportPage } from "./pages/ExportPage";
 import { JudgesPage } from "./pages/JudgesPage";
+import { ReleasesPage } from "./pages/ReleasesPage";
 import { RoundsPage } from "./pages/RoundsPage";
 import { ScoringPage } from "./pages/ScoringPage";
 import { EVENT_TITLE, TAB_STORAGE_KEY } from "./utils/constants";
@@ -17,6 +18,7 @@ const TABS = [
   { id: "candidates", label: "Candidates" },
   { id: "scoring", label: "Scoring" },
   { id: "rounds", label: "Title & CoC" },
+  { id: "releases", label: "Result Releases" },
   { id: "judges", label: "Judges" },
   { id: "export", label: "Export" },
 ] as const;
@@ -108,6 +110,7 @@ export default function App() {
             {tab === "candidates" ? <CandidatesPage /> : null}
             {tab === "scoring" ? <ScoringPage /> : null}
             {tab === "rounds" ? <RoundsPage /> : null}
+            {tab === "releases" ? <ReleasesPage /> : null}
             {tab === "judges" ? <JudgesPage /> : null}
             {tab === "export" ? <ExportPage /> : null}
           </main>
